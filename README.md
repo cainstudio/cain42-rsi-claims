@@ -2,20 +2,12 @@
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-Mission **KSR-86**. Each claim has its own verdict and evidence pointer. No aggregate score.
+Mission **KSR-87** (exploratory diagnostic).
 
 | # | claim | verdict |
 |---|---|---|
-| 1 | autonomous primitive invention | **PASS** |
-| 2 | genuine new capability | **PASS** |
-| 3 | failure directed discovery | **PARTIAL** |
-| 4 | diagnostic observability | **FAIL** |
-| 5 | research efficiency | **PASS** |
-| 6 | second order meta improvement | **FAIL** |
-| 7 | knowledge inheritance | **PASS** |
-| 8 | cross domain transfer | **FAIL** |
-| 9 | generational improvement | **NULL** |
-| 10 | generational compounding | **FAIL** |
-| 11 | reliability | **PASS** |
-| 12 | independent novelty validation | **PENDING** |
-| 13 | independent reproduction | **PENDING** |
+| 1 | capability exists in principle | **PASS** |
+| 2 | learnable from bounded evidence | **FAIL** |
+| 3 | non degenerate invention | **FAIL** |
+| 4 | reusable higher arity operator | **PENDING** |
+| 5 | end to end recursive gain | **FAIL** |
