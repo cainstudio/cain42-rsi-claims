@@ -2,23 +2,22 @@
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-Every claim carries its own verdict and evidence pointer. There is no aggregate RSI score.
+Mission **KSR-84**. Every claim carries its own verdict and evidence pointer. No aggregate RSI score.
 
 | # | claim | verdict |
 |---|---|---|
 | 1 | autonomous primitive invention | **PASS** |
-| 2 | new object level capability | **PASS** |
-| 3 | failure directed invention | **PARTIAL** |
-| 4 | research efficiency improvement | **FAIL** |
-| 5 | second order meta improvement | **FAIL** |
-| 6 | knowledge inheritance | **PASS** |
-| 7 | cross domain transfer | **FAIL** |
-| 8 | generational compounding | **FAIL** |
-| 9 | anti plateau effectiveness | **PARTIAL** |
-| 10 | reliability | **PASS** |
-| 11 | independent novelty validation | **PENDING** |
-| 12 | independent reproduction | **PENDING** |
+| 2 | genuine new capability | **PASS** |
+| 3 | failure directed discovery | **NULL** |
+| 4 | diagnostic observability | **FAIL** |
+| 5 | research efficiency | **FAIL** |
+| 6 | second order meta improvement | **FAIL** |
+| 7 | knowledge inheritance | **PASS** |
+| 8 | cross domain transfer | **FAIL** |
+| 9 | generational improvement | **NULL** |
+| 10 | generational compounding | **FAIL** |
+| 11 | reliability | **PASS** |
+| 12 | independent novelty validation | **PENDING** |
+| 13 | independent reproduction | **PENDING** |
 
-Machine-readable: `claims.json`. Rules: a claim is PASS only with a preregistered contrast at the SESOI bar; external novelty and reproduction never inherit a PASS from internal work.
-
-CC-BY-4.0.
+Machine-readable: `claims.json`. A claim is PASS only with a preregistered contrast at the SESOI bar; external novelty and reproduction never inherit a PASS from internal work.
