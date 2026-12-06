@@ -1,17 +1,17 @@
 {
  "schema": "cain42.rsi.claims.v1",
- "generated": "2026-12-06T14:10:31.275867+00:00",
+ "generated": "2026-12-06T15:09:26.364830+00:00",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "source": "artifacts/ksr85/KSR85_FINAL_REPORT.json",
- "mission": "KSR-85",
+ "source": "artifacts/ksr86/KSR86_FINAL_REPORT.json",
+ "mission": "KSR-86",
  "claims": [
   {
    "id": "1_autonomous_primitive_invention",
    "n": 1,
    "claim": "autonomous primitive invention",
    "verdict": "PASS",
-   "evidence": "KSR-83 certified 16/16 seeds; KSR-85 adds a synthesized decomposition operator for a class no fixed action repaired",
-   "mission": "KSR-85",
+   "evidence": "KSR-83: 16/16 seeds admitted an exactly certified out-of-closure primitive",
+   "mission": "KSR-86",
    "external_validation": "not claimed"
   },
   {
@@ -19,8 +19,8 @@
    "n": 2,
    "claim": "genuine new capability",
    "verdict": "PASS",
-   "evidence": "KSR-83 +0.398 vs no-inheritance; KSR-85 retains synthesized terms in an inherited term library",
-   "mission": "KSR-85",
+   "evidence": "KSR-83: +0.398 vs no-inheritance",
+   "mission": "KSR-86",
    "external_validation": "not claimed"
   },
   {
@@ -28,8 +28,8 @@
    "n": 3,
    "claim": "failure directed discovery",
    "verdict": "PARTIAL",
-   "evidence": "SYNTH 0.524 vs NO_SYNTH 0.510 (+0.014, p=0.06); zero-class repair 0.133 vs 0.000 (+0.133, p=0.00)",
-   "mission": "KSR-85",
+   "evidence": "repair 0.174 vs 0.000 (p=6.6e-04) but held-out vs no-synth +0.024 (Holm 0.058) \u2014 below the 0.05 bar",
+   "mission": "KSR-86",
    "external_validation": "not claimed"
   },
   {
@@ -37,8 +37,8 @@
    "n": 4,
    "claim": "diagnostic observability",
    "verdict": "FAIL",
-   "evidence": "KSR-84: RICH - COARSE = -0.007 (p=0.66); ORACLE ceiling 0.496",
-   "mission": "KSR-85",
+   "evidence": "KSR-84: RICH - COARSE = -0.007 (p=0.66)",
+   "mission": "KSR-86",
    "external_validation": "not claimed"
   },
   {
@@ -46,8 +46,8 @@
    "n": 5,
    "claim": "research efficiency",
    "verdict": "PASS",
-   "evidence": "units per repaired failure SYNTH 5.716e+07 vs HUMAN 6.907e+07, ratio 0.827",
-   "mission": "KSR-85",
+   "evidence": "compute ratio 0.877x human; reported, not gating under the owner directive",
+   "mission": "KSR-86",
    "external_validation": "not claimed"
   },
   {
@@ -55,8 +55,8 @@
    "n": 6,
    "claim": "second order meta improvement",
    "verdict": "FAIL",
-   "evidence": "KSR-81R human policy 0.767 vs FULL 0.726 at 4.1x lower cost; KSR-83 headroom 0.0069",
-   "mission": "KSR-85",
+   "evidence": "SYNTH 0.499 vs HUMAN 0.504 (diff -0.005, p=0.11): the synthesized operator does not beat the hand rule",
+   "mission": "KSR-86",
    "external_validation": "not claimed"
   },
   {
@@ -64,8 +64,8 @@
    "n": 7,
    "claim": "knowledge inheritance",
    "verdict": "PASS",
-   "evidence": "object library + synthesized term library inherited across generations",
-   "mission": "KSR-85",
+   "evidence": "object library + synthesized term library inherited",
+   "mission": "KSR-86",
    "external_validation": "not claimed"
   },
   {
@@ -73,8 +73,8 @@
    "n": 8,
    "claim": "cross domain transfer",
    "verdict": "FAIL",
-   "evidence": "S3 far transfer SYNTH 0.703; no arm exceeds its frozen baseline",
-   "mission": "KSR-85",
+   "evidence": "S3 far transfer SYNTH 0.669",
+   "mission": "KSR-86",
    "external_validation": "not claimed"
   },
   {
@@ -82,8 +82,8 @@
    "n": 9,
    "claim": "generational improvement",
    "verdict": "NULL",
-   "evidence": "SYNTH late-early -0.311",
-   "mission": "KSR-85",
+   "evidence": "SYNTH late-early -0.227",
+   "mission": "KSR-86",
    "external_validation": "not claimed"
   },
   {
@@ -91,8 +91,8 @@
    "n": 10,
    "claim": "generational compounding",
    "verdict": "FAIL",
-   "evidence": "no positive compounding above SESOI in any arm",
-   "mission": "KSR-85",
+   "evidence": "no positive compounding above SESOI",
+   "mission": "KSR-86",
    "external_validation": "not claimed"
   },
   {
@@ -100,8 +100,8 @@
    "n": 11,
    "claim": "reliability",
    "verdict": "PASS",
-   "evidence": "60 lineages; no seed or arm dropped after freeze",
-   "mission": "KSR-85",
+   "evidence": "40 lineages, no seed or arm dropped after freeze",
+   "mission": "KSR-86",
    "external_validation": "not claimed"
   },
   {
@@ -110,7 +110,7 @@
    "claim": "independent novelty validation",
    "verdict": "PENDING",
    "evidence": "no blinded external judge",
-   "mission": "KSR-85",
+   "mission": "KSR-86",
    "external_validation": "PENDING"
   },
   {
@@ -118,8 +118,8 @@
    "n": 13,
    "claim": "independent reproduction",
    "verdict": "PENDING",
-   "evidence": "KSR-84R engine replay 8/40 seeds; no external party",
-   "mission": "KSR-85",
+   "evidence": "KSR-84R engine replay 8/40; no external party",
+   "mission": "KSR-86",
    "external_validation": "PENDING"
   }
  ]

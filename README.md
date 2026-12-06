@@ -2,7 +2,7 @@
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-Mission **KSR-85**. Each claim has its own verdict and evidence pointer. No aggregate score.
+Mission **KSR-86**. Each claim has its own verdict and evidence pointer. No aggregate score.
 
 | # | claim | verdict |
 |---|---|---|
