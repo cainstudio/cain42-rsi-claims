@@ -2,12 +2,12 @@
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-Mission **KSR-87** (exploratory diagnostic).
+Mission **KSR-90**.
 
 | # | claim | verdict |
 |---|---|---|
-| 1 | capability exists in principle | **PASS** |
-| 2 | learnable from bounded evidence | **FAIL** |
-| 3 | non degenerate invention | **FAIL** |
-| 4 | reusable higher arity operator | **PENDING** |
-| 5 | end to end recursive gain | **FAIL** |
+| 1 | joint factorisation one argument | **FAIL** |
+| 2 | premise h P projection | **FAIL** |
+| 3 | premise h P affine | **FAIL** |
+| 4 | structure identified | **PASS** |
+| 5 | true RSI | **FAIL** |

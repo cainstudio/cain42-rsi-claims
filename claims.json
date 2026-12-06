@@ -1,49 +1,49 @@
 {
  "schema": "cain42.rsi.claims.v1",
- "generated": "2026-12-06T15:29:09.119257+00:00",
+ "generated": "2026-12-06T16:07:39.392242+00:00",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "source": "artifacts/ksr87/KSR87_FINAL_REPORT.json",
- "mission": "KSR-87",
+ "source": "artifacts/ksr90/KSR90_FINAL_REPORT.json",
+ "mission": "KSR-90",
  "claims": [
   {
-   "id": "1_capability_exists_in_principle",
+   "id": "1_joint_factorisation_one_argument",
    "n": 1,
-   "claim": "capability exists in principle",
-   "verdict": "PASS",
-   "evidence": "31/31 residual tasks factor through 3 raw coordinates; 0/31 through any 2",
-   "mission": "KSR-87"
+   "claim": "joint factorisation one argument",
+   "verdict": "FAIL",
+   "evidence": "best shared operator explains 1/8 tasks; not shared",
+   "mission": "KSR-90"
   },
   {
-   "id": "2_learnable_from_bounded_evidence",
+   "id": "2_premise_h_P_projection",
    "n": 2,
-   "claim": "learnable from bounded evidence",
+   "claim": "premise h P projection",
    "verdict": "FAIL",
-   "evidence": "at 40 probes accuracy is 0.86 < 0.9 admission gate; 0/12 admitted",
-   "mission": "KSR-87"
+   "evidence": "0/8 tasks",
+   "mission": "KSR-90"
   },
   {
-   "id": "3_non_degenerate_invention",
+   "id": "3_premise_h_P_affine",
    "n": 3,
-   "claim": "non degenerate invention",
+   "claim": "premise h P affine",
    "verdict": "FAIL",
-   "evidence": "admission at 60+ probes requires ~98-100% table coverage, i.e. memorisation of the task's carrier",
-   "mission": "KSR-87"
+   "evidence": "0/8 tasks",
+   "mission": "KSR-90"
   },
   {
-   "id": "4_reusable_higher_arity_operator",
+   "id": "4_structure_identified",
    "n": 4,
-   "claim": "reusable higher arity operator",
-   "verdict": "PENDING",
-   "evidence": "operator roles are task-specific in this generator; sharing across tasks is untested",
-   "mission": "KSR-87"
+   "claim": "structure identified",
+   "verdict": "PASS",
+   "evidence": "tasks are h(U,V) with both U and V degree-2 terms over frozen + earlier hidden operators, so a single composed argument is the wrong model",
+   "mission": "KSR-90"
   },
   {
-   "id": "5_end_to_end_recursive_gain",
+   "id": "5_true_RSI",
    "n": 5,
-   "claim": "end to end recursive gain",
+   "claim": "true RSI",
    "verdict": "FAIL",
-   "evidence": "no held-out gain from the residual class in KSR-84/85/86, and no admissible higher-arity operator here",
-   "mission": "KSR-87"
+   "evidence": "no shared operator, no reuse, no compounding",
+   "mission": "KSR-90"
   }
  ]
 }
